@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#252C38">
+  <meta name="description" content="Final Lab — Physics II exam trainer: concise theory answers with tap-to-reveal recall, guided step-by-step problem practice, read-aloud, and Card 0-style mock exams.">
+  <title>Final Lab · Physics II</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314213D'/%3E%3Cpath d='M36 8 15 36h14l-2 20 22-30H35l1-18Z' fill='%23FFB23E'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles-v5.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#theory" aria-label="Final Lab — home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M13.5 2 4.5 13.5H11L10 22l9.5-12H13l.5-8Z" fill="currentColor"/></svg>
+        </span>
+        <span class="brand-text"><strong>Final Lab</strong><small>Physics II · CSS 251</small></span>
+      </a>
+      <nav class="mainnav" aria-label="Study path">
+        <a class="navlink" data-route="theory" href="#theory"><span class="step-num">1</span>Learn</a>
+        <a class="navlink" data-route="problems" href="#problems"><span class="step-num">2</span>Practice</a>
+        <a class="navlink" data-route="test" href="#test"><span class="step-num">3</span>Test</a>
+        <a class="navlink" data-route="exam" href="#exam"><span class="step-num">4</span>Mock</a>
+        <a class="navlink" data-route="tickets" href="#tickets"><span class="step-num">✓</span>Tickets</a>
+        <a class="navlink" data-route="formulas" href="#formulas"><span class="step-num">∑</span>Formulas</a>
+      </nav>
+      <button class="voice-btn" type="button" data-action="voice-settings" aria-label="Read-aloud voice settings" title="Read-aloud voice settings">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+      </button>
+      <a class="readiness-pill" id="readiness-pill" href="#progress" aria-label="Open your progress"></a>
+    </div>
+  </header>
+  <div id="global-banner" aria-live="polite"></div>
+  <main id="app" class="app" tabindex="-1"></main>
+  <div id="modal-root"></div>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <noscript><div class="noscript">Final Lab needs JavaScript enabled to run.</div></noscript>
+
+  <script src="vendor/katex/katex.min.js"></script>
+  <script src="vendor/katex/auto-render.min.js"></script>
+  <script src="data/theory.js"></script>
+  <script src="data/theory-ru.js"></script>
+  <script src="data/formulas.js"></script>
+  <script src="data/problems-common.js"></script>
+  <script src="data/problems-electricity.js"></script>
+  <script src="data/problems-magnetism.js"></script>
+  <script src="data/mcqs.js"></script>
+  <script src="data/test-bank.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
